@@ -2,3 +2,19 @@
 *.mov
 *.psd
 *.aep
+# notebook and ops files live in the private <client>-visuals repo, never here (new-case-study public-tree gate)
+CASE_STUDY_LOG*
+CLIENT*.md
+COMMS_LOG*
+COMMS_PROFILE*
+*_LOG.md
+*_LOG.txt
+TODO*
+PROMISES*
+NOTES*
+CALL_BRIEF*
+_UNLOGGED*
+SPEAKERS.md
+*.yaml
+*.yml
+.env*
